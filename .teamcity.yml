@@ -5,6 +5,9 @@ jobs:
       - type: script
         script-content: echo build
   Notify:
+    repositories:
+      - main: 
+          enabled: false
     steps:
       - type: script
         script-content: |
