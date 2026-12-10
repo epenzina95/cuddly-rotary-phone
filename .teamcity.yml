@@ -1,0 +1,10 @@
+version: 1
+jobs:
+  Build:
+    steps:
+      - type: script
+        script-content: echo build
+  Notify:
+    steps:
+      - type: script
+        script-content: echo notify
